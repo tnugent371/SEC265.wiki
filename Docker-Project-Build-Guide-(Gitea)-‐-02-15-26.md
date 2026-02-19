@@ -16,7 +16,7 @@ Then, make your docker.compose.yml file:
 
 
 
-```services:
+`services:
   db:
     image: postgres:16
     container_name: gitea-db
@@ -55,7 +55,7 @@ volumes:
   gitea_data:
 
 networks:
-  gitea_net:```
+  gitea_net:`
 
 
 
