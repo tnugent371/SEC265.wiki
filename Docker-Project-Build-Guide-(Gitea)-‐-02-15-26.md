@@ -6,17 +6,17 @@ From here, I assume you have Docker installed, are using a Linux system, and hav
 First, make a directory for this to live.
 
 
-mkdir ~/gitea-stack
-cd ~/gitea-stack
+`mkdir ~/gitea-stack`
+`cd ~/gitea-stack`
 
 
 Then, make your docker.compose.yml file:
 
-vi docker.compose.yml
+`vi docker.compose.yml`
 
 
 
-services:
+```services:
   db:
     image: postgres:16
     container_name: gitea-db
@@ -55,21 +55,21 @@ volumes:
   gitea_data:
 
 networks:
-  gitea_net:
+  gitea_net:```
 
 
 
 Then, run
 
 
-ufw allow 3000
-ufw allow 5432
+`ufw allow 3000`
+`ufw allow 5432`
 
 
 And finally
 
 
-docker compose up -d
+`docker compose up -d`
 
 
 From there, connect to the web app at your-ip:3000, select postgres for your db, and input your username and password, and select install.
