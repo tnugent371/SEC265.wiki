@@ -59,6 +59,8 @@ networks:
 
 
 
+(docker-compose.yml file based on the one here: https://docs.gitea.com/installation/install-with-docker#postgresql-database with a few uneeded portions removed and my own username/password used.  Note: This is not my actual password, nice try)
+
 Then, run
 
 
