@@ -18,24 +18,24 @@ Then, make your docker.compose.yml file:
 
 ```services:
   db:
-    image: postgres:16
-    container_name: gitea-db
+    image: postgres:16 # Just a specific version of postgres
+    container_name: gitea-db # Giving it a name so it's easier to manage
     restart: always
     environment:
       - POSTGRES_USER=trevor.nugent
       - POSTGRES_PASSWWORD=obviouslySuperSecure123
       - POSTGRES_DB=gitea
-    volumes:
+    volumes: # Sets a permanent volume that won't change even if postgres has a version update, is restarted, etc.
       - gitea_db:/var/lib/postgresql/data
     networks:
-      - gitea_net
+      - gitea_net # Puts it under the same network as gitea so they can communicate
 
   gitea:
     image: gitea/gitea:latest
     container_name: gitea-app
     restart: always
     depends_on:
-      - db
+      - db # Makes gitea watch postgres as a dependancy it requires
     ports:
       - "3000:3000"
       - "2222:22"
@@ -57,6 +57,8 @@ volumes:
 networks:
   gitea_net:
 ```
+
+
 
 
 
