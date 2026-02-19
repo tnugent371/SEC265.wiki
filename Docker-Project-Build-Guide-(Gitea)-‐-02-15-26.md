@@ -55,7 +55,8 @@ volumes:
   gitea_data:
 
 networks:
-  gitea_net:```
+  gitea_net:
+```
 
 
 
