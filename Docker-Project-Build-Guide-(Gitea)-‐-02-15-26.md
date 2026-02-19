@@ -17,11 +17,11 @@ Then, make your docker.compose.yml file:
 
 
 ```services:
-  db:
-    image: postgres:16
-    container_name: gitea-db
-    restart: always
-    environment:
+`  db:`
+    `image: postgres:16`
+    `container_name: gitea-db`
+    `restart: always`
+    `environment:`
       - POSTGRES_USER=trevor.nugent
       - POSTGRES_PASSWWORD=obviouslySuperSecure123
       - POSTGRES_DB=gitea
